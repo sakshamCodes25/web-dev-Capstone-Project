@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VERA | Quiet Luxury Fashion &amp; Leather Goods</title>
+
+  <!-- Google Fonts: Playfair Display (Serif) & Inter (Sans-Serif) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+  <!-- Accessibility Skip Link -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- =========================================
+       HEADER & NAVIGATION
+       ========================================= -->
+  <header>
+    <div class="container header-flex">
+      <a href="#" class="brand-logo">VERA</a>
+
+      <nav aria-label="Primary Navigation">
+        <ul>
+          <li><a href="#categories">Categories</a></li>
+          <li><a href="#new-arrivals">This Week's Edit</a></li>
+          <li><a href="#bestsellers">Best Sellers</a></li>
+          <li><a href="#product-detail">Featured Bag</a></li>
+          <li><a href="#newsletter">Membership</a></li>
+        </ul>
+      </nav>
+
+      <a href="#product-detail" class="cart-link">Cart (1)</a>
+    </div>
+  </header>
+
+  <!-- =========================================
+       MAIN CONTENT
+       ========================================= -->
+  <main id="main-content">
+
+    <!-- HERO BANNER -->
+    <section class="hero">
+      <div class="container hero-flex">
+        <div class="hero-text">
+          <h1>Quiet luxury,<br>loudly considered.</h1>
+          <p>
+            Explore premium clothing and statement accessories curated for every season,
+            every style, and every occasion.
+          </p>
+          <a href="#new-arrivals" class="btn">Shop The Edit</a>
+        </div>
+        <div class="hero-image">
+          <img
+            src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=900&q=80"
+            alt="Models wearing tailored beige and cream quiet luxury outfits"
+          >
+        </div>
+      </div>
+    </section>
+
+    <!-- CIRCULAR CATEGORY STRIP -->
+    <section id="categories" class="categories" aria-label="Shop by Category">
+      <div class="container category-list">
+        <a href="#new-arrivals" class="category-card">
+          <img src="https://images.unsplash.com/photo-1617137968427-85924c800a22?auto=format&fit=crop&w=250&q=80" alt="Men's clothing category">
+          <h3>Men</h3>
+          <span>120+ Items</span>
+        </a>
+        <a href="#new-arrivals" class="category-card">
+          <img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=250&q=80" alt="Women's clothing category">
+          <h3>Women</h3>
+          <span>180+ Items</span>
+        </a>
+        <a href="#product-detail" class="category-card">
+          <img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=250&q=80" alt="Leather bags category">
+          <h3>Bags</h3>
+          <span>220+ Items</span>
+        </a>
+        <a href="#bestsellers" class="category-card">
+          <img src="https://images.unsplash.com/photo-1543163521-1bf539c55dd2?auto=format&fit=crop&w=250&q=80" alt="Shoes category">
+          <h3>Shoes</h3>
+          <span>140+ Items</span>
+        </a>
+        <a href="#new-arrivals" class="category-card">
+          <img src="https://images.unsplash.com/photo-1524592094714-0f0654e20314?auto=format&fit=crop&w=250&q=80" alt="Watches category">
+          <h3>Watches</h3>
+          <span>210+ Items</span>
+        </a>
+        <a href="#bestsellers" class="category-card">
+          <img src="https://images.unsplash.com/photo-1511499767150-a48a237f0083?auto=format&fit=crop&w=250&q=80" alt="Accessories category">
+          <h3>Accessories</h3>
+          <span>320+ Items</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- PRODUCT LISTING & FILTER SIDEBAR -->
+    <section id="new-arrivals" class="shop-section">
+      <div class="container">
+        <div class="section-heading">
+          <span>New Arrivals</span>
+          <h2>Curated Seasonal Collection</h2>
+        </div>
+
+        <div class="shop-layout">
+          <!-- FILTER SIDEBAR (<aside>) -->
+          <aside class="filter-sidebar" aria-label="Filter Products">
+            <h3>Filter By</h3>
+            <form action="#new-arrivals" method="get">
+              <div class="filter-group">
+                <h4>Category</h4>
+                <label><input type="checkbox" name="cat" value="clothing" checked> Clothing</label>
+                <label><input type="checkbox" name="cat" value="bags" checked> Leather Bags</label>
+                <label><input type="checkbox" name="cat" value="watches"> Watches</label>
+                <label><input type="checkbox" name="cat" value="shoes"> Footwear</label>
+              </div>
+
+              <div class="filter-group">
+                <h4>Price Range</h4>
+                <label><input type="checkbox" name="price" value="under250"> Under $250</label>
+                <label><input type="checkbox" name="price" value="250to500" checked> $250 &ndash; $500</label>
+                <label><input type="checkbox" name="price" value="over500"> $500 &amp; Above</label>
+              </div>
+
+              <div class="filter-group">
+                <h4>Color</h4>
+                <label><input type="checkbox" name="color" value="cream" checked> Cream / Ivory</label>
+                <label><input type="checkbox" name="color" value="taupe"> Taupe / Sand</label>
+                <label><input type="checkbox" name="color" value="cognac"> Cognac Brown</label>
+              </div>
+
+              <div class="filter-actions">
+                <button type="submit" class="btn btn-small">Apply</button>
+                <button type="reset" class="btn btn-small btn-reset">Reset</button>
+              </div>
+            </form>
+          </aside>
+
+          <!-- PRODUCT GRIDS -->
+          <div>
+            <h3 class="sub-heading">This Week's Edit</h3>
+            <div class="product-grid">
+              <article class="product-card">
+                <a href="#product-detail">
+                  <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=500&q=80" alt="The Column Dress in cream organic cotton">
+                  <div class="product-info">
+                    <h4>The Column Dress</h4>
+                    <p>Organic Cotton &bull; Cream</p>
+                    <span class="product-price">$420</span>
+                  </div>
+                </a>
+              </article>
+
+              <article class="product-card">
+                <a href="#product-detail">
+                  <img src="https://images.unsplash.com/photo-1522312346375-d1a52e2b99b3?auto=format&fit=crop&w=500&q=80" alt="Hand Leather Watch with black leather strap">
+                  <div class="product-info">
+                    <h4>Hand Leather Watch</h4>
+                    <p>Calf Leather &bull; Taupe</p>
+                    <span class="product-price">$540</span>
+                  </div>
+                </a>
+              </article>
+
+              <article class="product-card">
+                <a href="#product-detail">
+                  <img src="https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?auto=format&fit=crop&w=500&q=80" alt="Tailored Trouser in cream cotton twill">
+                  <div class="product-info">
+                    <h4>Tailored Trouser</h4>
+                    <p>Cotton Twill &bull; Cream</p>
+                    <span class="product-price">$310</span>
+                  </div>
+                </a>
+              </article>
+            </div>
+
+            <h3 id="bestsellers" class="sub-heading">Best Sellers</h3>
+            <div class="product-grid">
+              <article class="product-card">
+                <a href="#product-detail">
+                  <img src="https://images.unsplash.com/photo-1576566588028-4147f3842f27?auto=format&fit=crop&w=500&q=80" alt="Cashmere Crewneck Sweater in ivory">
+                  <div class="product-info">
+                    <h4>Cashmere Sweater</h4>
+                    <p>100% Cashmere &bull; Ivory</p>
+                    <span class="product-price">$280</span>
+                  </div>
+                </a>
+              </article>
+
+              <article class="product-card">
+                <a href="#product-detail">
+                  <img src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=500&q=80" alt="Structured Leather Tote Bag in cognac">
+                  <div class="product-info">
+                    <h4>Structured Tote Bag</h4>
+                    <p>Grain Leather &bull; Cognac</p>
+                    <span class="product-price">$340</span>
+                  </div>
+                </a>
+              </article>
+
+              <article class="product-card">
+                <a href="#product-detail">
+                  <img src="https://images.unsplash.com/photo-1608256246200-53e635b5b65f?auto=format&fit=crop&w=500&q=80" alt="Ankle Boot in dark brown leather">
+                  <div class="product-info">
+                    <h4>Atelier Ankle Boot</h4>
+                    <p>Smooth Leather &bull; Espresso</p>
+                    <span class="product-price">$390</span>
+                  </div>
+                </a>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURED PRODUCT DETAIL & ADD-TO-CART UI -->
+    <section id="product-detail" class="product-detail-section">
+      <div class="container">
+        <div class="detail-card">
+          <div class="detail-image">
+            <img
+              src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=800&q=80"
+              alt="Structured Leather Tote Bag in warm cognac brown"
+            >
+          </div>
+
+          <div class="detail-info">
+            <span>Signature Leather Capsule</span>
+            <h2>Structured Leather Tote Bag</h2>
+            <p class="detail-price">$340.00</p>
+            <p class="detail-desc">
+              Handcrafted from full-grain Italian leather with brushed brass hardware,
+              a structured silhouette, and a detachable crossbody strap for everyday versatility.
+            </p>
+
+            <!-- Standard HTML Add-to-Cart Form -->
+            <form action="#product-detail" method="post">
+              <div class="form-row">
+                <strong>Select Size</strong>
+                <div class="size-options">
+                  <label><input type="radio" name="size" value="S" required> Small (S)</label>
+                  <label><input type="radio" name="size" value="M" checked> Medium (M)</label>
+                  <label><input type="radio" name="size" value="L"> Large (L)</label>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <label for="quantity"><strong>Quantity</strong></label>
+                <input type="number" id="quantity" name="quantity" class="qty-input" value="1" min="1" max="10" required>
+              </div>
+
+              <button type="submit" class="btn">Add to Cart &mdash; $340</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- NEWSLETTER SIGN-UP FORM -->
+    <section id="newsletter" class="newsletter-section">
+      <div class="container newsletter-box">
+        <h2>Join &amp; Get 10% Off</h2>
+        <p>Sign up now and enjoy exclusive seasonal edits and 10% off your first order, just for members.</p>
+
+        <form class="newsletter-form" action="#newsletter" method="post">
+          <div>
+            <label for="full-name">Full Name</label>
+            <input type="text" id="full-name" name="full-name" placeholder="Enter your full name" required>
+          </div>
+
+          <div>
+            <label for="email-address">Email Address</label>
+            <input type="email" id="email-address" name="email-address" placeholder="you@example.com" required>
+          </div>
+
+          <button type="submit" class="btn">Become a Member</button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- =========================================
+       FOOTER
+       ========================================= -->
+  <footer>
+    <div class="container">
+      <div class="footer-flex">
+        <div>
+          <strong class="brand-logo">VERA</strong>
+          <p>Timeless wardrobe essentials &amp; leather goods.</p>
+        </div>
+
+        <ul class="footer-links">
+          <li><a href="#categories">Collections</a></li>
+          <li><a href="#new-arrivals">Shop Edit</a></li>
+          <li><a href="#product-detail">Shipping &amp; Returns</a></li>
+          <li><a href="mailto:hello@verastudio.com">hello@verastudio.com</a></li>
+        </ul>
+
+        <!-- Simple Inline SVG Social Icons -->
+        <div class="social-icons">
+          <a href="#newsletter" aria-label="Instagram">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="2" y="2" width="20" height="20" rx="5"></rect>
+              <circle cx="12" cy="12" r="4"></circle>
+            </svg>
+          </a>
+          <a href="#newsletter" aria-label="Twitter">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M23 3a10.9 10.9 0 0 1-3.14 1.53A4.48 4.48 0 0 0 12 8v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5"></path>
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <p class="copyright">&copy; 2026 VERA Studio. First-Year Web Design Project.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
